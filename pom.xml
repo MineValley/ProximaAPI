@@ -56,7 +56,7 @@
         <dependency>
             <groupId>redis.clients</groupId>
             <artifactId>jedis</artifactId>
-            <version>6.0.0</version>
+            <version>8.1.0</version>
         </dependency>
         <!-- Because of unknown reasons, when depending on the velocity api, the javax.annotation.Nonnull can't be found
         therefore we include the jsr305 library -->
